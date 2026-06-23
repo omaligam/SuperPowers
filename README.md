@@ -1,0 +1,2 @@
+# SuperPowers
+superpowers for claude
